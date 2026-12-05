@@ -27,7 +27,7 @@ Officers are reminded at login when trials end within 3 days.
 
 ## Attunements
 
-**Raids > Attunements** shows who is attuned to each raid. Each character reports itself when it logs in with the addon.
+**Raids > Attunements** shows who is attuned to each raid. Each character reports itself when it logs in with the addon. Tick **Mains Only** to hide alts.
 
 ## Bank
 

@@ -2,7 +2,7 @@ Two ways to try Iron Ledger without touching the guild's real data.
 
 ## Practice loot council
 
-`/il lctest`, or **Try Test Mode** on the Loot Council page, runs a whole loot council session by yourself, with simulated raiders and council members. It uses the items you're wearing, so put some gear on first.
+`/il lctest`, or **Try Test Mode** on the Loot Council page, runs a whole loot council session by yourself, with simulated raiders and council members. It uses the items you're wearing, so put some gear on first. A test session always includes a ring and a trinket, so you can see how the council is shown both of the items you wear in those slots.
 
 You see both sides: the response window a raider gets, and the council window with its candidate table, votes, escalation and awards. Nothing is recorded.
 
@@ -10,7 +10,7 @@ You see both sides: the response window a raider gets, and the council window wi
 
 The sandbox is a private practice copy of the guild. Officers can set up teams, schedule raids, try permissions and run the 50/50 in it, and nobody outside it sees anything.
 
-1. Everyone testing types `/il sandbox <character>`, using the **same** character name. That guild member acts as Guild Master in the sandbox.
+1. Everyone testing types `/il sandbox <character>`, using the **same** character name: the full name, first name and surname, in any case. That guild member acts as Guild Master in the sandbox.
 2. That character enables Iron Ledger in the sandbox, as in [[Getting Started|Getting-Started]].
 3. Testers now share the sandbox's data with each other only.
 

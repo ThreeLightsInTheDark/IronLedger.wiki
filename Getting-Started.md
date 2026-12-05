@@ -28,6 +28,7 @@ Open **Admin > Permissions**. For each guild rank, tick what it may do:
 | Assign Council Seats and Roles | Set council seats, substitutes and loot council settings |
 | Edit Loot Records, Answer Appeals | Fix loot records, answer questions about awards, see the council audit |
 | Record Attendance | Have their addon record attendance |
+| Configure Consumables | Build the consumables profiles raiders are checked against |
 | Run the 50/50 | Open, close and draw 50/50 rounds |
 | Moderate Crafting Orders | Cancel anyone's crafting order |
 | Update the Bank Ledger | Record the guild bank's contents |
@@ -38,6 +39,7 @@ A rank can also be marked **This Rank Is a Trial Rank**, which puts a Trial badg
 
 Then give the **personal roles**, which belong to one character rather than a rank. Click a role and pick the character:
 
+- **Addon Admin:** has every permission the Guild Master has in the addon, whatever the character's rank.
 - **Final Authority** and **Deputy Final Authority:** decide loot when the council is deadlocked.
 - **50/50 Runner:** the character members mail gold to for the raffle.
 - **Bank Character:** characters that hold guild goods. Their bags and gold go into the bank ledger when they log in.
@@ -50,11 +52,15 @@ Open **Raids > Teams** and click **New Team**. Give it a name and raid size, the
 
 ## 5. Check the guild settings
 
-Open `/il options` and look through **Guild Settings**: when signups close, how long raiders have to answer for loot, how many votes win, the 50/50 ticket price and so on. The defaults are sensible, and every setting is listed on the [[Admin]] page.
+Open `/il options` and look through **Guild Settings** (the **Guild Settings** button on Admin > Permissions opens it): when signups close, how long raiders have to answer for loot, how many votes win, the 50/50 ticket price and so on. The defaults are sensible, and every setting is listed on the [[Admin]] page.
 
 Set **Start of the current raid tier** under Guild Settings > General when a new tier starts. Loot this tier and attendance percentages count from that date.
 
-## 6. Schedule the first raid
+## 6. Set the raid's consumables
+
+Open **Raids > Consumables** and click **Add Raid Template** for a starting set of profiles (Tank, Healer, Damage and Everyone), then adjust them. Raiders see what to bring on their Readiness page. See [[Consumables Profiles|Consumables-Profiles]].
+
+## 7. Schedule the first raid
 
 Open **Raids > Schedule**, click **New Event** (or a day on the calendar), and fill in the raid. Members see it on their Home page and can sign up. See [[Schedule and Signups|Schedule-and-Signups]].
 

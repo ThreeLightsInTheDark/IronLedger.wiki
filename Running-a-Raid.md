@@ -40,14 +40,43 @@ Attendance is recorded on its own during a scheduled raid. One addon records it:
 
 Attendance counts from the tier start set in Guild Settings > General. The snapshot interval and bench credit are under Guild Settings > Attendance.
 
-## Readiness
+## Readiness and the Buff Check
 
-**Raids > Readiness** shows whether raiders are ready: durability, missing enchants, buffs and consumables, with a score.
+**Raids > Readiness** shows whether the raid is ready. [[Readiness]] explains what each raider sees; this is the leader's side. What raiders are asked to bring is set by officers under [[Consumables Profiles|Consumables-Profiles]].
 
-- **Ask the Raid to Report** asks every raider's addon to check itself.
-- **Check Myself** checks your own character.
+The buttons below are for the group's leader and assistants, and for raid team leaders.
 
-Each raider's addon checks only itself, out of combat. Set the consumables to look for under Guild Settings > Readiness, as a list of item IDs. Readiness can also be shown in the loot council table (Guild Settings > Loot Council).
+### Before the pull
+
+1. **Buff Check** reads everyone in the group, out of combat. It covers members without the addon, since it reads their buffs directly.
+2. **Post Missing to Raid** posts who lacks what to raid chat: missing buffs from the Raid Buffs tab, missing consumables from the Gear and Consumables tab. Hover it to see what will be posted.
+3. **Ask the Raid to Report** asks every raider's addon to check itself and report. A ready check does the same.
+
+The **Ready Check** quick button does the ready check and the Buff Check in one click. See [[Quick Buttons|Quick-Buttons]].
+
+### The Gear and Consumables tab
+
+A row per raider, with a column per kind of consumable (Flask, Elixir, Food and so on), then **Durability**, **Enchants** and **Score**. The line above the table totals each column.
+
+- **Problems Only** hides raiders with nothing missing.
+- Hover a raider for their profile, each slot, and which gear slots are and aren't enchanted.
+- With **Configure Consumables**, right-click a raider to assign them a profile by hand.
+
+What a raider carries in their bags can only come from their own addon. A raider without the addon shows their buffs only, after a Buff Check.
+
+### The Raid Buffs tab
+
+One column per class buff: Fortitude, Mark of the Wild, Intellect, Spirit, Shadow Protection, Thorns and Blessings.
+
+- A buff is expected only when a class that casts it is in the group.
+- Intellect, Spirit and Blessing of Wisdom are skipped for warriors and rogues.
+- Thorns is expected on tanks only. A raider is a tank if the raid group has them as Tank or Main Tank, or failing that from their signup or team role.
+- Blessings are counted against the number of paladins, up to three.
+- Spirit and Shadow Protection are expected only once someone in the raid has them.
+
+Buffs can't be read in combat or during a boss fight.
+
+Readiness can also be shown in the loot council table (Guild Settings > Loot Council).
 
 ## Boss assignments
 
@@ -65,4 +94,4 @@ In a group, only team members who are actually there are used.
 
 ## Attunements
 
-**Raids > Attunements** shows who is attuned to each raid. Every character reports its own attunements when it logs in with the addon, so characters that haven't logged in since show "not reported".
+**Raids > Attunements** shows who is attuned to each raid. Every character reports its own attunements when it logs in with the addon, so characters that haven't logged in since show "not reported". Tick **Mains Only** to hide alts.

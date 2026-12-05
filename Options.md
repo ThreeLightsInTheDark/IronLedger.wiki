@@ -17,8 +17,16 @@ Open the options with `/il options`, Shift-click on the minimap button, or **Opt
 
 These apply to your whole account:
 
-- **Theme:** the skin (Iron Ledger, Modern Dark, Blackout, Classic or Minimal, plus EllesmereUI when it's installed), the font and the accent color. A new install starts on Blackout.
+- **Theme:** the skin (Iron Ledger, Modern Dark, Blackout, Forever, Classic or Minimal, plus EllesmereUI when it's installed), the font and the accent color. **Forever** is drawn with the game's own art: its metal window frame, red buttons, tabs and scroll bars. A new install starts on Forever.
 - **Size and Window:** scale, font size and background opacity, locking the window in place, and resetting its size and position.
+
+## Quick Buttons
+
+**Buttons:** show or hide the quick buttons and each of their bars, keep them up outside a group, lock them, and set their layout and the pull countdown's length.
+
+**Key Bindings:** a key for each quick button.
+
+See [[Quick Buttons|Quick-Buttons]].
 
 ## Guild Settings
 
@@ -26,7 +34,9 @@ Officers see the guild's shared settings here. See [[Admin]].
 
 ## About
 
-The version, a summary of the commands, and the credits: the raid loot data comes from ForeverDB.net (https://foreverdb.net).
+The addon's version and description, links to this wiki and the issue tracker, a **What's New** button, a summary of the commands, and the credits: the raid loot data comes from ForeverDB.net (https://foreverdb.net).
+
+Iron Ledger is also listed in the game's own Options > AddOns, with a button that opens this window.
 
 ## Resetting
 

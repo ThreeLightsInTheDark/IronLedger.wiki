@@ -1,4 +1,4 @@
-**Guild > Roster & Alts** lists the guild with each character's level, rank, main, teams and when they were last online. Search by name, or tick **Mains Only** to hide alts.
+**Guild > Roster & Alts** lists the guild with each character's level, rank, main, teams and when they were last online. Search by name, tick **Mains Only** to hide alts, or tick **Online Only** to see who's on now.
 
 ## Why alts are linked
 

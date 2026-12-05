@@ -39,6 +39,8 @@ A player has one seat per team, but can sit on another team as a different chara
 
 Click a member to change their **Seat Character**, **Main Role** and **Off-Role**, or to **Remove From Team**.
 
+A member who leaves the guild stays on the team until someone removes them. Their Rank column reads **Not in the Guild**, so sorting by Rank brings them together.
+
 **Roles:** Main Tank, Off Tank, Healer or Damage. The main role is what a member signs up as by default. Warlocks, Mages, Hunters and Rogues are always Damage.
 
 The team page shows its makeup by role and **Seats by Class**.

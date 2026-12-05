@@ -6,7 +6,9 @@ The **Admin** pages are for officers. You see them if your rank has at least one
 
 ### Rank permissions
 
-Pick a rank from the drop-down and tick what it may do. [[Getting Started|Getting-Started]] explains each one. The Guild Master rank always has every permission.
+Pick a rank from the drop-down and tick what it may do. [[Getting Started|Getting-Started]] explains each one. The Guild Master rank and Addon Admins always have every permission.
+
+The **Guild Settings** button at the top right opens the options at the guild's settings.
 
 A rank can also be marked:
 - **This Rank Is a Trial Rank:** its members show a Trial badge next to their name, in the loot council too.
@@ -22,6 +24,7 @@ Roles belong to one character, on top of their rank. Click a role and pick a cha
 
 | Role | What it does |
 |---|---|
+| Addon Admin | Has every permission the Guild Master has in the addon, whatever the character's rank. Given and removed by the Guild Master, a rank with **Admin: Settings and Permissions**, or another Addon Admin. |
 | Final Authority | Decides loot when the council is deadlocked |
 | Deputy Final Authority | Decides when the Final Authority is offline or wants the item |
 | 50/50 Runner | The character members mail gold to for the 50/50 |
@@ -31,7 +34,9 @@ Council seats and each team's Master Looter are set per team, on the [[team page
 
 ## Guild settings
 
-Open `/il options` > **Guild Settings**. Settings are shared with every member. Each needs a permission to change, and settings you can't change are grayed out.
+Open `/il options` > **Guild Settings**, or click **Guild Settings** on Admin > Permissions. Settings are shared with every member. Each needs a permission to change, and settings you can't change are grayed out.
+
+What raiders should use and bring isn't a setting: officers build it under **Raids > Consumables**. See [[Consumables Profiles|Consumables-Profiles]].
 
 | Page | Setting | Default |
 |---|---|---|
@@ -43,7 +48,6 @@ Open `/il options` > **Guild Settings**. Settings are shared with every member. 
 | Schedule | Tanks, Healers and Damage wanted in a 40-player raid | 4, 10 and 26 |
 | Attendance | Minutes between attendance snapshots | 30 |
 | Attendance | Bench and standby online in the guild count as attended | On |
-| Readiness | Consumable item IDs raiders should carry (comma separated) | None |
 | Loot Council | See [[Running the Loot Council|Running-the-Loot-Council]] | |
 | Wishlists | Items per raid on a wishlist (0 = no limit) | 10 |
 | 50/50 | See [[Running the 50/50|Running-the-50-50]] | |
@@ -60,7 +64,7 @@ Open `/il options` > **Guild Settings**. Settings are shared with every member. 
 **Admin > Debug** helps when something isn't syncing:
 
 - **Addon Users Online:** who has the addon, their version, and when their addon was last heard from.
-- **In-Game Checks:** tests of things the addon relies on, such as master loot, trading, mail, `/roll`, and **drops** (run it inside a dungeon or raid after a boss kill to see what drop recording saw). Click a check to run it; most need you somewhere specific, like at a mailbox or with a boss corpse open.
+- **In-Game Checks:** tests of things the addon relies on, such as master loot, trading, mail, `/roll`, reading buffs and bags, and **drops** (run it inside a dungeon or raid after a boss kill to see what drop recording saw). Click a check to run it; most need you somewhere specific, like at a mailbox or with a boss corpse open.
 - **Log:** the addon's recent messages.
 - **Self-Test:** asks online members' addons to answer, to check yours can reach them.
 - **Toggle Message Log:** logs every addon message, for tracking down a problem.
